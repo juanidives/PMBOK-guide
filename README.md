@@ -216,8 +216,6 @@ O prompt 4 é o mais importante do conjunto — foi ele que teria evitado a cica
 ```
 ├── README.md          # Documentação completa do projeto
 ├── /fontes            # Fontes utilizadas e links de acesso
-├── /prints            # Evidências das respostas do NotebookLM
-└── /miniguia          # Resumos, glossário e prompts em arquivos separados
 ```
 
 ---
